@@ -1,6 +1,6 @@
 # Installation on OpenShift Online
 
-If you don´t want to pay anything for your self hosted football application you can use [OpenShift Online](https://manage.openshift.com/). It´s free for one project and you get up to 1024 MB memory and 1 GB storage.
+If you don´t want to pay anything for your self hosted football application you can use [OpenShift Online](https://manage.openshift.com/). It´s free for one project and you get up to 1024 MB memory and 1 GB storage. We use the storage to place our h2 file based database on it. You can create backups of your own with the build-in functionality.
 
 Create a project with the released docker image from Docker Hub and these environment properties (example values):
 
